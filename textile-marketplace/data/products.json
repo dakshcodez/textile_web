@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Cotton Crew Neck T-Shirt",
+    "category": "T-Shirts",
+    "price": 299,
+    "moq": 50,
+    "fabric": "100% Cotton",
+    "seller": "Sharma Hosiery Pvt Ltd",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+    "description": "Soft breathable cotton t-shirt suitable for bulk orders."
+  },
+  {
+    "id": 2,
+    "name": "Men's Ankle Socks (Pack of 5)",
+    "category": "Socks",
+    "price": 199,
+    "moq": 100,
+    "fabric": "Cotton Blend",
+    "seller": "Delhi Knitwear Co.",
+    "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82",
+    "description": "Durable socks ideal for daily wear."
+  },
+  {
+    "id": 3,
+    "name": "Thermal Innerwear Set",
+    "category": "Innerwear",
+    "price": 799,
+    "moq": 30,
+    "fabric": "Polyester Blend",
+    "seller": "Ludhiana Textiles",
+    "image": "https://images.unsplash.com/photo-1602810319428-019690571b5b",
+    "description": "Warm and comfortable thermal wear."
+  },
+  {
+    "id": 4,
+    "name": "Plain Round Neck T-Shirt",
+    "category": "T-Shirts",
+    "price": 249,
+    "moq": 70,
+    "fabric": "Cotton",
+    "seller": "Tiruppur Garments",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+    "description": "Perfect for printing and branding."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Sharma Hosiery Pvt Ltd",
+    "location": "Ludhiana, India",
+    "rating": 4.5,
+    "products": 120,
+    "description": "Leading cotton hosiery manufacturer.",
+    "logo": "https://via.placeholder.com/100"
+  },
+  {
+    "id": 2,
+    "name": "Tiruppur Garments",
+    "location": "Tiruppur, India",
+    "rating": 4.3,
+    "products": 200,
+    "description": "Exporter of premium t-shirts.",
+    "logo": "https://via.placeholder.com/100"
+  },
+  {
+    "id": 3,
+    "name": "Delhi Knitwear Co.",
+    "location": "Delhi, India",
+    "rating": 4.1,
+    "products": 80,
+    "description": "Specialized in socks and knitwear.",
+    "logo": "https://via.placeholder.com/100"
+  }
+]

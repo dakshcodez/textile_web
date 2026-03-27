@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Textile Marketplace • Products</title>
+    <meta name="description" content="Browse hosiery products by category, MOQ, and fabric details." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="../index.html">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__text">
+            <span class="brand__name">Textile Marketplace</span>
+            <span class="brand__tag">Hosiery sourcing hub</span>
+          </span>
+        </a>
+        <button class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Menu">
+          Menu
+        </button>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="../index.html" data-i18n="nav.home">Home</a>
+          <a href="./products.html" data-i18n="nav.products">Products</a>
+          <a href="./sellers.html" data-i18n="nav.sellers">Sellers</a>
+          <a href="./wishlist.html" data-i18n="nav.wishlist"
+            >Wishlist <span class="nav__badge" data-wishlist-count>0</span></a
+          >
+          <a href="./dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+          <a href="./inquiry.html" data-i18n="nav.inquiry">Inquiry</a>
+          <a href="./auth.html" data-i18n="nav.auth">Login / Signup</a>
+          <a href="./about.html" data-i18n="nav.about">About</a>
+        </nav>
+        <div class="top-actions">
+          <button class="btn btn--ghost" type="button" data-lang-toggle>
+            <span class="pill pill--accent" data-lang-label>English</span>
+          </button>
+          <a class="btn btn--primary" href="./inquiry.html" data-i18n="home.ctaInquiry">Create an inquiry</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <div class="kicker">Catalog</div>
+            <h1 data-i18n="products.title">Products</h1>
+            <p class="lead" data-i18n="products.subtitle">
+              Search, filter, and compare MOQ, fabric, and pricing — all from one place.
+            </p>
+          </div>
+        </div>
+
+        <section class="card" aria-label="Product filters">
+          <div class="card__body">
+            <div class="toolbar">
+              <div class="field" style="flex: 1; min-width: 240px">
+                <label for="q" data-i18n="common.search">Search</label>
+                <input
+                  id="q"
+                  class="input"
+                  type="search"
+                  placeholder="Search by name, fabric, seller"
+                  data-i18n-placeholder="common.search"
+                />
+              </div>
+              <div class="field">
+                <label for="category" data-i18n="common.category">Category</label>
+                <select id="category" class="select"></select>
+              </div>
+              <div class="field">
+                <label for="sort" data-i18n="common.sort">Sort</label>
+                <select id="sort" class="select">
+                  <option value="priceAsc" data-i18n="common.priceLowHigh">Price: Low to High</option>
+                  <option value="priceDesc" data-i18n="common.priceHighLow">Price: High to Low</option>
+                  <option value="nameAsc" data-i18n="common.nameAZ">Name: A → Z</option>
+                </select>
+              </div>
+              <div class="field" style="min-width: 140px">
+                <label>&nbsp;</label>
+                <button id="reset" class="btn" type="button">Reset</button>
+              </div>
+            </div>
+            <div class="divider"></div>
+            <div class="muted">
+              Showing <strong id="count">0</strong> products. Click any card to open product details.
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-label="Products grid">
+          <div id="grid" class="grid grid-4" aria-live="polite"></div>
+          <div id="empty" class="notice" style="display: none; margin-top: 16px">
+            No products match your filters. Try a different category or search term.
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand" style="min-width: auto">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <div class="brand__text">
+              <div class="brand__name">Textile Marketplace</div>
+              <div class="brand__tag" data-i18n="footer.tagline">
+                A hosiery product aggregator connecting buyers and verified sellers.
+              </div>
+            </div>
+          </div>
+          <div class="fineprint">Frontend-only demo with local JSON data.</div>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 10px" data-i18n="footer.quickLinks">Quick links</h3>
+          <div class="stack">
+            <a href="./products.html" data-i18n="nav.products">Products</a>
+            <a href="./sellers.html" data-i18n="nav.sellers">Sellers</a>
+            <a href="./inquiry.html" data-i18n="nav.inquiry">Inquiry</a>
+            <a href="./about.html" data-i18n="nav.about">About</a>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 10px" data-i18n="footer.contact">Contact</h3>
+          <p class="muted" data-i18n="footer.contactText">
+            For partnerships and bulk sourcing, reach out to our team.
+          </p>
+          <div class="stack" style="margin-top: 10px">
+            <div><span class="pill" data-i18n="footer.emailLabel">Email</span> support@textilemarketplace.example</div>
+            <div><span class="pill" data-i18n="footer.phoneLabel">Phone</span> +91 90000 00000</div>
+            <div>
+              <span class="pill" data-i18n="footer.locationLabel">Location</span>
+              <span data-i18n="footer.locationText">India • Buyer & Seller network</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module">
+      import { initApp } from "../js/app.js";
+      import { fetchJson, formatINR, getQueryParam } from "../js/api.js";
+      import { addToWishlist, isInWishlist, removeFromWishlist } from "../js/wishlist.js";
+
+      const grid = document.getElementById("grid");
+      const empty = document.getElementById("empty");
+      const count = document.getElementById("count");
+      const q = document.getElementById("q");
+      const category = document.getElementById("category");
+      const sort = document.getElementById("sort");
+      const reset = document.getElementById("reset");
+
+      let products = [];
+
+      function buildCategoryOptions(items) {
+        const categories = Array.from(new Set(items.map((p) => p.category))).sort();
+        category.innerHTML = [
+          `<option value="all">All categories</option>`,
+          ...categories.map((c) => `<option value="${c}">${c}</option>`),
+        ].join("");
+      }
+
+      function matches(p, query, cat) {
+        const ql = query.trim().toLowerCase();
+        const okQ =
+          !ql ||
+          p.name.toLowerCase().includes(ql) ||
+          p.fabric.toLowerCase().includes(ql) ||
+          p.seller.toLowerCase().includes(ql) ||
+          p.category.toLowerCase().includes(ql);
+        const okC = cat === "all" || p.category === cat;
+        return okQ && okC;
+      }
+
+      function sortItems(items, mode) {
+        const arr = [...items];
+        if (mode === "priceAsc") arr.sort((a, b) => a.price - b.price);
+        if (mode === "priceDesc") arr.sort((a, b) => b.price - a.price);
+        if (mode === "nameAsc") arr.sort((a, b) => a.name.localeCompare(b.name));
+        return arr;
+      }
+
+      function card(p) {
+        const inW = isInWishlist(p.id);
+        return `
+          <article class="card">
+            <a href="./product-detail.html?id=${p.id}" aria-label="${p.name}">
+              <div class="product-media">
+                <img src="${p.image}?auto=format&fit=crop&w=900&q=80" alt="${p.name}" loading="lazy" />
+              </div>
+            </a>
+            <div class="card__body">
+              <h3 class="card__title">${p.name}</h3>
+              <div class="card__meta">${p.category} • ${p.fabric}</div>
+              <div class="divider"></div>
+              <div class="muted">Seller: <strong>${p.seller}</strong></div>
+              <div class="muted">MOQ: <strong>${p.moq}</strong></div>
+              <div style="margin-top:8px">
+                <span class="price">${formatINR(p.price)}</span>
+                <span class="muted"> / unit (indicative)</span>
+              </div>
+              <div class="hero__actions" style="margin-top:12px">
+                <a class="btn" href="./product-detail.html?id=${p.id}">View details</a>
+                <button class="btn ${inW ? "" : "btn--primary"}" type="button" data-wish="${p.id}">
+                  ${inW ? "Remove" : "Save"}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function render() {
+        const filtered = products.filter((p) => matches(p, q.value, category.value));
+        const sorted = sortItems(filtered, sort.value);
+        count.textContent = String(sorted.length);
+        grid.innerHTML = sorted.map(card).join("");
+        empty.style.display = sorted.length === 0 ? "block" : "none";
+      }
+
+      function syncFromUrl() {
+        const cat = getQueryParam("category");
+        if (cat) category.value = cat;
+      }
+
+      async function run() {
+        await initApp({ wishlistDefaultPath: "../data/wishlist-default.json" });
+        products = await fetchJson("../data/products.json");
+        buildCategoryOptions(products);
+        syncFromUrl();
+        render();
+
+        q.addEventListener("input", render);
+        category.addEventListener("change", render);
+        sort.addEventListener("change", render);
+        reset.addEventListener("click", () => {
+          q.value = "";
+          category.value = "all";
+          sort.value = "priceAsc";
+          render();
+        });
+
+        grid.addEventListener("click", (e) => {
+          const btn = e.target.closest("button[data-wish]");
+          if (!btn) return;
+          const id = Number(btn.getAttribute("data-wish"));
+          const product = products.find((x) => x.id === id);
+          if (!product) return;
+          if (isInWishlist(id)) removeFromWishlist(id);
+          else addToWishlist(product);
+          window.dispatchEvent(new Event("storage"));
+          render();
+        });
+      }
+
+      run().catch(() => {
+        grid.innerHTML =
+          '<div class="notice notice--danger">Could not load products. Please run this website from a local server.</div>';
+      });
+    </script>
+  </body>
+</html>
+

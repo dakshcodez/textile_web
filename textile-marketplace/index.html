@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Textile Marketplace • Home</title>
+    <meta
+      name="description"
+      content="Textile Marketplace is a hosiery product aggregator connecting buyers and sellers with clear product data and structured inquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="./index.html">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+              <path
+                d="M7 3h10a2 2 0 0 1 2 2v2a3 3 0 0 1-3 3h-1.1a3.9 3.9 0 0 0-1.5.3l-1.8.8a4.6 4.6 0 0 1-1.9.4H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm0 12h9.2c.9 0 1.8.3 2.5.8l.7.5a2 2 0 0 1 .6 2.6A3.7 3.7 0 0 1 16.6 21H7a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2Z"
+              />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Textile Marketplace</span>
+            <span class="brand__tag">Hosiery sourcing hub</span>
+          </span>
+        </a>
+
+        <button class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Menu">
+          Menu
+        </button>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="./index.html" data-i18n="nav.home">Home</a>
+          <a href="./pages/products.html" data-i18n="nav.products">Products</a>
+          <a href="./pages/sellers.html" data-i18n="nav.sellers">Sellers</a>
+          <a href="./pages/wishlist.html" data-i18n="nav.wishlist"
+            >Wishlist <span class="nav__badge" data-wishlist-count>0</span></a
+          >
+          <a href="./pages/dashboard.html" data-i18n="nav.dashboard">Dashboard</a>
+          <a href="./pages/inquiry.html" data-i18n="nav.inquiry">Inquiry</a>
+          <a href="./pages/auth.html" data-i18n="nav.auth">Login / Signup</a>
+          <a href="./pages/about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <div class="top-actions">
+          <button class="btn btn--ghost" type="button" data-lang-toggle>
+            <span class="pill pill--accent" data-lang-label>English</span>
+          </button>
+          <a class="btn btn--primary" href="./pages/inquiry.html" data-i18n="home.ctaInquiry"
+            >Create an inquiry</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <div class="container">
+        <section class="hero">
+          <div class="hero__panel">
+            <div class="kicker" data-i18n="home.kicker">Textile Marketplace</div>
+            <h1 style="margin-top: 10px" data-i18n="home.title">
+              Source hosiery products at scale — with clarity and trust.
+            </h1>
+            <p class="lead" style="margin-top: 12px" data-i18n="home.subtitle">
+              Compare products, check MOQ and fabric details, and contact sellers faster through a
+              structured inquiry flow.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="./pages/products.html" data-i18n="home.ctaBrowse"
+                >Browse products</a
+              >
+              <a class="btn" href="./pages/inquiry.html" data-i18n="home.ctaInquiry">Create an inquiry</a>
+            </div>
+            <div class="divider"></div>
+            <div class="grid grid-2">
+              <div class="notice">
+                <div class="kicker" style="margin-bottom: 6px">Bulk-first listings</div>
+                <div class="muted">MOQ, fabric, and seller info visible upfront.</div>
+              </div>
+              <div class="notice">
+                <div class="kicker" style="margin-bottom: 6px">Structured inquiry</div>
+                <div class="muted">Reduce back-and-forth and get quicker responses.</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero__image" aria-label="Hosiery products">
+            <img
+              src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?auto=format&fit=crop&w=1200&q=80"
+              alt="High-quality apparel product photography on hangers"
+              loading="eager"
+            />
+          </div>
+        </section>
+
+        <section class="section" aria-label="Featured products">
+          <div class="section__head">
+            <div>
+              <div class="kicker" data-i18n="home.featuredNote">Handpicked listings from active sellers.</div>
+              <h2 data-i18n="home.featuredTitle">Featured products</h2>
+            </div>
+            <a class="btn" href="./pages/products.html" data-i18n="common.viewDetails">View details</a>
+          </div>
+          <div id="featuredGrid" class="grid grid-4" aria-live="polite"></div>
+        </section>
+
+        <section class="section" aria-label="Categories">
+          <div class="section__head">
+            <div>
+              <div class="kicker">Curated for hosiery sourcing</div>
+              <h2 data-i18n="home.categoriesTitle">Popular categories</h2>
+            </div>
+          </div>
+          <div class="grid grid-4">
+            <a class="card" href="./pages/products.html?category=T-Shirts">
+              <div class="card__body">
+                <h3 class="card__title">T-Shirts</h3>
+                <p class="card__meta">Cotton basics, blanks for printing, bulk-ready SKUs.</p>
+                <div class="chip-row">
+                  <span class="chip chip--accent">Branding friendly</span>
+                  <span class="chip">MOQ-based</span>
+                </div>
+              </div>
+            </a>
+            <a class="card" href="./pages/products.html?category=Socks">
+              <div class="card__body">
+                <h3 class="card__title">Socks</h3>
+                <p class="card__meta">Everyday wear, multi-pack options, long-lasting blends.</p>
+                <div class="chip-row">
+                  <span class="chip chip--accent">High turnover</span>
+                  <span class="chip">Pack options</span>
+                </div>
+              </div>
+            </a>
+            <a class="card" href="./pages/products.html?category=Innerwear">
+              <div class="card__body">
+                <h3 class="card__title">Innerwear</h3>
+                <p class="card__meta">Thermals and inner layers optimized for comfort and warmth.</p>
+                <div class="chip-row">
+                  <span class="chip chip--accent">Seasonal demand</span>
+                  <span class="chip">Fabric details</span>
+                </div>
+              </div>
+            </a>
+            <a class="card" href="./pages/sellers.html">
+              <div class="card__body">
+                <h3 class="card__title">Manufacturers</h3>
+                <p class="card__meta">Explore sellers with ratings, locations, and catalogs.</p>
+                <div class="chip-row">
+                  <span class="chip chip--accent">Verified profiles</span>
+                  <span class="chip">Clear counts</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="section" aria-label="How it works">
+          <div class="section__head">
+            <div>
+              <div class="kicker">Simple steps</div>
+              <h2 data-i18n="home.howTitle">How it works</h2>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">1) Discover products</h3>
+                <p class="card__meta">Search by category, compare price, MOQ, fabric, and seller details.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">2) Shortlist quickly</h3>
+                <p class="card__meta">Save items to your wishlist so decisions stay organized.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">3) Send an inquiry</h3>
+                <p class="card__meta">
+                  Share quantity, fabric preferences, and delivery timeline to get faster responses.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-label="Why choose us">
+          <div class="section__head">
+            <div>
+              <div class="kicker">Built for bulk sourcing</div>
+              <h2 data-i18n="home.whyTitle">Why choose us</h2>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">Clear MOQ & fabric</h3>
+                <p class="card__meta">No guessing. Compare listings with consistent information.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">Seller visibility</h3>
+                <p class="card__meta">Know who you’re talking to—location, rating, and catalog size.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">Professional workflow</h3>
+                <p class="card__meta">From shortlist to inquiry, everything stays structured.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-label="Testimonials">
+          <div class="section__head">
+            <div>
+              <div class="kicker">Buyer stories</div>
+              <h2 data-i18n="home.testimonialsTitle">Trusted by sourcing teams</h2>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">“Our MOQ discussions became faster.”</h3>
+                <p class="card__meta">
+                  “The product pages show MOQ and fabric clearly, so our team can shortlist in one pass.”
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Retail buyer • Pune</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">“Professional seller profiles help trust.”</h3>
+                <p class="card__meta">
+                  “We used seller ratings and locations to pick partners before sending inquiries.”
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Distributor • Jaipur</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card__body">
+                <h3 class="card__title">“Wishlist keeps our options organized.”</h3>
+                <p class="card__meta">
+                  “We share shortlisted SKUs internally and move to inquiry without losing context.”
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Procurement • Bengaluru</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-label="Call to action">
+          <div class="card">
+            <div class="card__body two-col" style="align-items: center">
+              <div>
+                <div class="kicker" data-i18n="home.ctaText">
+                  Build an inquiry in minutes and share requirements with verified sellers.
+                </div>
+                <h2 style="margin-top: 10px" data-i18n="home.ctaTitle">Ready to source confidently?</h2>
+                <p class="lead" style="margin-top: 8px">
+                  Keep it simple: choose a product, mention quantity, and get a reply with bulk pricing guidance.
+                </p>
+              </div>
+              <div style="display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap">
+                <a class="btn" href="./pages/wishlist.html" data-i18n="nav.wishlist">Wishlist</a>
+                <a class="btn btn--primary" href="./pages/inquiry.html" data-i18n="home.ctaButton"
+                  >Start an inquiry</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand" style="min-width: auto">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <div class="brand__text">
+              <div class="brand__name">Textile Marketplace</div>
+              <div class="brand__tag" data-i18n="footer.tagline">
+                A hosiery product aggregator connecting buyers and verified sellers.
+              </div>
+            </div>
+          </div>
+          <div class="fineprint">
+            Solid-color UI • Responsive pages • Frontend-only demo with local JSON data.
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 10px" data-i18n="footer.quickLinks">Quick links</h3>
+          <div class="stack">
+            <a href="./pages/products.html" data-i18n="nav.products">Products</a>
+            <a href="./pages/sellers.html" data-i18n="nav.sellers">Sellers</a>
+            <a href="./pages/inquiry.html" data-i18n="nav.inquiry">Inquiry</a>
+            <a href="./pages/about.html" data-i18n="nav.about">About</a>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 10px" data-i18n="footer.contact">Contact</h3>
+          <p class="muted" data-i18n="footer.contactText">
+            For partnerships and bulk sourcing, reach out to our team.
+          </p>
+          <div class="stack" style="margin-top: 10px">
+            <div><span class="pill" data-i18n="footer.emailLabel">Email</span> support@textilemarketplace.example</div>
+            <div><span class="pill" data-i18n="footer.phoneLabel">Phone</span> +91 90000 00000</div>
+            <div>
+              <span class="pill" data-i18n="footer.locationLabel">Location</span>
+              <span data-i18n="footer.locationText">India • Buyer & Seller network</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module">
+      import { initApp } from "./js/app.js";
+      import { fetchJson, formatINR } from "./js/api.js";
+      import { addToWishlist, isInWishlist } from "./js/wishlist.js";
+
+      const grid = document.getElementById("featuredGrid");
+
+      function productCard(p) {
+        const inW = isInWishlist(p.id);
+        return `
+          <article class="card">
+            <div class="product-media">
+              <img src="${p.image}?auto=format&fit=crop&w=800&q=80" alt="${p.name}" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" style="margin-bottom:6px">${p.name}</h3>
+              <div class="card__meta">${p.category} • ${p.fabric}</div>
+              <div class="divider"></div>
+              <div class="grid" style="gap:8px">
+                <div class="muted">Seller: <strong>${p.seller}</strong></div>
+                <div class="muted">MOQ: <strong>${p.moq}</strong> • Price: <span class="price">${formatINR(
+                  p.price
+                )}</span></div>
+              </div>
+              <div class="hero__actions" style="margin-top:12px">
+                <a class="btn" href="./pages/product-detail.html?id=${p.id}">View details</a>
+                <button class="btn btn--primary" data-wish data-id="${p.id}" ${
+                  inW ? 'data-inw="1"' : ""
+                }>${inW ? "Saved" : "Save"}</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      async function run() {
+        await initApp({ wishlistDefaultPath: "./data/wishlist-default.json" });
+        const products = await fetchJson("./data/products.json");
+        grid.innerHTML = products.slice(0, 4).map(productCard).join("");
+
+        grid.addEventListener("click", async (e) => {
+          const btn = e.target.closest("[data-wish]");
+          if (!btn) return;
+          const id = Number(btn.getAttribute("data-id"));
+          const product = products.find((x) => x.id === id);
+          if (!product) return;
+          addToWishlist(product);
+          btn.textContent = "Saved";
+          btn.setAttribute("data-inw", "1");
+          window.dispatchEvent(new Event("storage"));
+        });
+      }
+
+      run().catch(() => {
+        grid.innerHTML =
+          '<div class="notice notice--danger">Could not load featured products. Please run this website from a local server.</div>';
+      });
+    </script>
+  </body>
+</html>
+
